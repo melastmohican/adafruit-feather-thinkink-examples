@@ -59,6 +59,7 @@ Sketches using the Adafruit_EPD library and custom subclasses that adapt unrelea
 - `ThinkInk_GDEM0154F61H/`: Good Display 1.54" 4-color panel via custom class `ThinkInk_154_Quadcolor_GDEM0154F61H`.
 - `ThinkInk_GDEY0213F52/`: Good Display 2.13" 4-color panel via custom class `ThinkInk_213_Quadcolor_GDEY0213F52`.
 - `ThinkInk_GDEY0266T90H/`: Good Display 2.66" high-resolution (360x184) monochrome panel via custom class `ThinkInk_266_Mono_GDEY0266T90H`.
+- `ThinkInk_GDEY029F51H/`: Good Display 2.9" 4-color (168x384 native, 384x168 landscape, JD79667) via custom class `ThinkInk_290_Quadcolor_GDEY029F51H` subclassing `Adafruit_JD79667`. Requires a 24-pin Type-D (opposite-side) FFC cable (Adafruit 6384) + inline coupler because `FPC-H016` has rear-side contacts.
 - `ThinkInk_GDEQ0426T82_MacPaint/`: Good Display 4.26" monochrome 800x480 benchmark with upstream `ThinkInk_426_Grayscale4_GDEQ`.
 - `ThinkInk_GDEY075T7/`: Good Display 7.5" monochrome 800x480 demo using upstream `ThinkInk_750_Mono_AAAMFGN` (UC8179).
 
@@ -79,6 +80,7 @@ Sketches using Jean-Marc Zingg's GxEPD2 library, configured for RP2040 `SPI1` wi
 - `EPD/GDEY0266T90/Demo/`: Waveshare 2.66" 296x152 monochrome (SSD1680).
 - `EPD/GDEY0266T90H/Demo/`: Good Display 2.66" 360x184 monochrome (SSD1685) using local driver class.
 - `EPD/GDEY0266Z90/Demo/`: Waveshare 2.66" 296x152 tricolor (SSD1680).
+- `EPD/GDEY029F51H/Demo/`: Good Display 2.9" 168x384 (384x168 landscape) 4-color 6-screen demo (`GxEPD2_290c_GDEY029F51H`, JD79667). Requires a 24-pin Type-D (opposite-side) FFC cable (Adafruit 6384) + inline coupler because `FPC-H016` has rear-side contacts.
 - `EPD/GDEY037T03/Demo/`: Adafruit 6395 3.7" 240x416 monochrome (SSD1677).
 - `EPD/GDEM037F51/Demo/`: Waveshare 3.7" 240x416 4-color (IST7163) using local driver class.
 - `EPD/GDEQ0426T82/MacPaint/`: 4.26" 800x480 handwriting partial update demo with trailing-dot redraw.
@@ -96,6 +98,7 @@ Vendor-provided bare-metal C++ drivers adapted for the Feather RP2040 ThinkInk p
 - `GDEY0266T90/`: 2.66" monochrome (SSD1680).
 - `GDEY0266T90H/`: 2.66" 360x184 monochrome (SSD1685).
 - `GDEY0266Z90/`: 2.66" tricolor (SSD1680).
+- `GDEY029F51H/`: 2.9" 168x384 4-color (JD79667). Requires a 24-pin Type-D (opposite-side) FFC cable (Adafruit 6384) + inline coupler because `FPC-H016` has rear-side contacts.
 - `GDEY075T7/`: 7.5" 800x480 monochrome (UC8179), full, fast, 4-gray, and partial refresh clock.
 
 ### 5. Waveshare Vendor Drivers (`arduino/`)

@@ -325,6 +325,25 @@ WFT0215CZA4 HZ 2546
   - `arduino/good_display/GDEY029F52/` (Good Display vendor sample)
 - **Verified on hardware:** all four sketches on the Feather RP2040 ThinkInk.
 
+### Good Display 2.9inch 4-Color e-Paper / GDEY029F51H
+- **Link to page:** https://www.good-display.com/product/464.html
+- **Colors:** black, white, yellow, red (4 native colors)
+- **Resolution:** 384×168 (168×384 native raster) · 2 bits per pixel (16,128-byte framebuffer)
+- **Full Refresh supported:** Yes (~16 s)
+- **Fast Refresh supported:** No (vendor sample provides full update only)
+- **Partial Refresh supported:** No
+- **IC driver:** JD79667 (BUSY active LOW: 0 = busy, 1 = ready)
+- **GxEPD2 support/driver:** Upstream `GxEPD2_290c_GDEY029F51H`
+- **Adafruit_EPD support:** Local class `ThinkInk_290_Quadcolor_GDEY029F51H` subclassing `Adafruit_JD79667` with Good Display's TRES 168×384 init (`0x00, 0xA8, 0x01, 0x80`) instead of Adafruit's default 180×384 table
+- **Notes:** Distinct from GDEY029F52 (296×128, JD79661). Waveshare has no 168×384 2.9inch 4-color driver. Unit on hand: `FPC-H016 23.09.26`, sticker `029SW-F51H-B2`, lot `N9B8401`.
+- **FPC Hardware Adapter Required:** Unlike `GDEY029F52` (front-side gold contacts), `GDEY029F51H` (`FPC-H016`) puts its gold contacts on the **rear (sticker) face** of the flex tail, while the Feather RP2040 ThinkInk's 24-pin ZIF socket is **top-contact only**. Inserting the panel directly face-up leaves all pins open-circuit; flipping it face-down reverses pins 1..24 (do not do this). Connect through a **24-pin 0.5 mm Type-D (opposite-side) FFC cable** ([Adafruit 6384](https://www.adafruit.com/product/6384)) and a straight-through 24-pin inline coupler ([Adafruit 4524](https://www.adafruit.com/product/4524), oriented with internal contacts facing down) so Pin 1 stays on Pin 1 and the Feather end enters contacts-up. A Type-A (same-side) extension cable will not bridge it.
+- **Good Display reference:** [GDEY029F51H](https://www.good-display.com/product/464.html)
+- **Sketches:**
+  - `arduino/Adafruit_EPD/ThinkInk_GDEY029F51H/` (Adafruit_EPD with local `ThinkInk_290_Quadcolor_GDEY029F51H`)
+  - `arduino/GxEPD2/EPD/GDEY029F51H/Demo/` (GxEPD2 `GxEPD2_290c_GDEY029F51H`, 6-screen demo)
+  - `arduino/good_display/GDEY029F51H/` (Good Display `AU-GDEY029F51H-20230712` vendor sample)
+- **Status:** Compiled for Feather RP2040 ThinkInk; pending hardware verification on this board with a Type-D FFC adapter (all three driver paths verified on XIAO MG24 using Seeed's dual-contact 24-pin ZIF).
+
 ### Good Display 4.2inch e-Paper (monochrome, 400×300) / GDEY042T81
 - **Link to page:** https://www.good-display.com/product/386.html
 - **Waveshare page:** https://www.waveshare.com/4.2inch-e-paper-module.htm (4.2inch e-Paper Module V2, same glass)

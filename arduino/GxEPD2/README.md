@@ -36,6 +36,7 @@ Each subfolder contains a targeted `Demo/` sketch configured for a specific pane
 - `GDEY0266T90/Demo/`: Waveshare 2.66" 296x152 monochrome panel (SSD1680). Uses upstream `GxEPD2_266_GDEY0266T90`.
 - `GDEY0266T90H/Demo/`: Good Display 2.66" 360x184 high-resolution monochrome panel (SSD1685). Uses local driver class `GxEPD2_266_GDEY0266T90H.h`.
 - `GDEY0266Z90/Demo/`: Waveshare 2.66" 296x152 red/black/white panel (SSD1680). Uses upstream `GxEPD2_266c`.
+- `GDEY029F51H/Demo/`: Good Display 2.9" 168x384 (384x168 landscape) 4-color panel (JD79667). Uses upstream `GxEPD2_290c_GDEY029F51H` for the 6-screen demo suite. Requires a 24-pin 0.5 mm Type-D (opposite-side) FFC cable (Adafruit 6384) + inline coupler because `FPC-H016` has rear-side gold contacts while the Feather ThinkInk ZIF is top-contact only.
 - `GDEY037T03/Demo/`: Adafruit 6395 bare display, 3.7" 240x416 monochrome (SSD1677). Uses upstream `GxEPD2_370_GDEY037T03`.
 - `GDEM037F51/Demo/`: Waveshare 3.7" 240x416 4-color panel (IST7163). Uses local driver class `GxEPD2_370c_GDEM037F51.h`.
 - `GDEQ0426T82/MacPaint/`: Good Display 4.26" 800x480 monochrome panel (SSD1677). Implements the MacPaint handwriting partial update demo with trailing-dot redraw inside the paged loop to eliminate ghosting (~0.5 s per dot).

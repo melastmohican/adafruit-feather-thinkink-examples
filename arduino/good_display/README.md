@@ -31,4 +31,5 @@ SPI1.begin();
 - `GDEY0266T90/`: 2.66" 296x152 monochrome panel (SSD1680 controller). Demonstrates full refresh (~2 s), fast refresh (~1.0 s to 1.5 s), and partial refresh (~0.5 s).
 - `GDEY0266T90H/`: 2.66" 360x184 high-resolution monochrome panel (SSD1685 controller). Sets register 0x21 to 184 source lines to prevent noise borders. Demonstrates full refresh (~2 s) and partial refresh (~0.4 s).
 - `GDEY0266Z90/`: 2.66" 296x152 red/black/white panel (SSD1680 controller). Demonstrates full 3-color refresh (~15 s).
+- `GDEY029F51H/`: 2.9" 168x384 4-color panel (JD79667 controller, BUSY active LOW). Demonstrates full 4-color bitmap update (~16 s) and single-color fills. Requires a 24-pin 0.5 mm Type-D (opposite-side) FFC cable (Adafruit 6384) + inline coupler because `FPC-H016` has rear-side gold contacts while the Feather ThinkInk ZIF is top-contact only.
 - `GDEY075T7/`: 7.5" 800x480 monochrome panel (UC8179 controller, BUSY active LOW). Demonstrates full refresh (~3 s), fast refresh (~1.5 s), 4-gray mode, and partial refresh clock (~0.3 s).
