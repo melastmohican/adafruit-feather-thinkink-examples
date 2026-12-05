@@ -39,6 +39,7 @@ Each subfolder contains a targeted `Demo/` sketch configured for a specific pane
 - `GDEY037T03/Demo/`: Adafruit 6395 bare display, 3.7" 240x416 monochrome (SSD1677). Uses upstream `GxEPD2_370_GDEY037T03`.
 - `GDEM037F51/Demo/`: Waveshare 3.7" 240x416 4-color panel (IST7163). Uses local driver class `GxEPD2_370c_GDEM037F51.h`.
 - `GDEQ0426T82/MacPaint/`: Good Display 4.26" 800x480 monochrome panel (SSD1677). Implements the MacPaint handwriting partial update demo with trailing-dot redraw inside the paged loop to eliminate ghosting (~0.5 s per dot).
+- `GDEY075T7/Demo/`: Good Display 7.5" 800x480 monochrome panel (UC8179). Uses upstream `GxEPD2_750_GDEY075T7` for the 6-screen demo suite.
 
 ## Required Libraries
 

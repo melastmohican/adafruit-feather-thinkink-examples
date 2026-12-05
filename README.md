@@ -18,6 +18,9 @@ https://www.good-display.com/product/742.html (GDEY029F52 - JD79661) \
 https://www.waveshare.com/2.9inch-e-paper-module-g.htm (Waveshare 2.9inch e-Paper (G) - JD79661) \
 https://www.good-display.com/product/386.html (GDEY042T81 - SSD1683) \
 https://www.waveshare.com/4.2inch-e-paper-module.htm (Waveshare 4.2inch e-Paper Module V2 - SSD1683) \
+https://www.good-display.com/product/396.html (GDEY075T7 - UC8179) \
+https://www.waveshare.com/7.5inch-e-paper.htm (Waveshare 7.5inch e-Paper V2 - UC8179) \
+https://www.seeedstudio.com/7-5-Monochrome-ePaper-Display-with-800x480-Pixels-p-5788.html (Seeed 104990861 / HINK-T075A04-A0 - UC8179) \
 https://learn.adafruit.com/adafruit-rp2040-feather-thinkink \
 https://github.com/adafruit/Adafruit-Feather-RP2040-ThinkInk \
 https://github.com/earlephilhower/arduino-pico/blob/master/variants/adafruit_feather_thinkink/pins_arduino.h \
@@ -339,4 +342,23 @@ WFT0215CZA4 HZ 2546
   - `arduino/Adafruit_EPD/ThinkInk_GDEY042T81/` (Adafruit_EPD `ThinkInk_420_Grayscale4_MFGN`, 4-level grayscale)
   - `arduino/GxEPD2/EPD/GDEY042T81/Demo/` (GxEPD2 `GxEPD2_420_GDEY042T81`, 6-screen demo)
   - `arduino/good_display/GDEY042T81/` (Good Display vendor sample)
+- **Verified on hardware:** all four sketches on the Feather RP2040 ThinkInk.
+
+### Good Display 7.5inch e-Paper (monochrome, 800×480) / GDEY075T7
+- **Good Display reference:** [GDEY075T7](https://www.good-display.com/product/396.html)
+- **Waveshare page:** https://www.waveshare.com/7.5inch-e-paper.htm (7.5inch e-Paper V2, same 800×480 UC8179 interface)
+- **Alias unit:** Seeed Studio SKU 104990861 (SeekInk/HINK `T075A04` rev A0, `HINK-T075A04-A0`, UC8179)
+- **Colors:** black, white (supports 4-level grayscale via Good Display sample)
+- **Resolution:** 800×480 · 1 bit per pixel (48,000-byte framebuffer)
+- **Full Refresh supported:** Yes (~3 s spec; ~1.58 s measured on GxEPD2)
+- **Fast Refresh supported:** Yes (~1.5 s)
+- **Partial Refresh supported:** Yes (~0.3 s)
+- **IC driver:** UC8179 (BUSY active LOW: 0 = busy, 1 = ready)
+- **GxEPD2 support/driver:** Upstream `GxEPD2_750_GDEY075T7`
+- **Adafruit_EPD support:** Upstream `ThinkInk_750_Mono_AAAMFGN`
+- **Sketches:**
+  - `arduino/Waveshare_7in5_V2/` (Waveshare `epd7in5_V2` Arduino_R4 vendor driver using factory OTP waveform, 40 s BUSY timeout)
+  - `arduino/Adafruit_EPD/ThinkInk_GDEY075T7/` (Adafruit_EPD `ThinkInk_750_Mono_AAAMFGN`, banner/typography and geometry screens)
+  - `arduino/GxEPD2/EPD/GDEY075T7/Demo/` (GxEPD2 `GxEPD2_750_GDEY075T7`, 6-screen demo)
+  - `arduino/good_display/GDEY075T7/` (Good Display `A32-GDEY075T7-FP4G-20241217` vendor sample: full, fast, 4-gray, partial clock)
 - **Verified on hardware:** all four sketches on the Feather RP2040 ThinkInk.

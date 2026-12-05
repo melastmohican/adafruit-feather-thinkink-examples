@@ -60,6 +60,7 @@ Sketches using the Adafruit_EPD library and custom subclasses that adapt unrelea
 - `ThinkInk_GDEY0213F52/`: Good Display 2.13" 4-color panel via custom class `ThinkInk_213_Quadcolor_GDEY0213F52`.
 - `ThinkInk_GDEY0266T90H/`: Good Display 2.66" high-resolution (360x184) monochrome panel via custom class `ThinkInk_266_Mono_GDEY0266T90H`.
 - `ThinkInk_GDEQ0426T82_MacPaint/`: Good Display 4.26" monochrome 800x480 benchmark with upstream `ThinkInk_426_Grayscale4_GDEQ`.
+- `ThinkInk_GDEY075T7/`: Good Display 7.5" monochrome 800x480 demo using upstream `ThinkInk_750_Mono_AAAMFGN` (UC8179).
 
 ### 3. GxEPD2 (`arduino/GxEPD2/`)
 Sketches using Jean-Marc Zingg's GxEPD2 library, configured for RP2040 `SPI1` with both full-frame buffering and paged rendering. Full details: [GxEPD2/README.md](file:///Users/mordor/Src/adafruit-feather-thinkink-examples/arduino/GxEPD2/README.md).
@@ -81,6 +82,7 @@ Sketches using Jean-Marc Zingg's GxEPD2 library, configured for RP2040 `SPI1` wi
 - `EPD/GDEY037T03/Demo/`: Adafruit 6395 3.7" 240x416 monochrome (SSD1677).
 - `EPD/GDEM037F51/Demo/`: Waveshare 3.7" 240x416 4-color (IST7163) using local driver class.
 - `EPD/GDEQ0426T82/MacPaint/`: 4.26" 800x480 handwriting partial update demo with trailing-dot redraw.
+- `EPD/GDEY075T7/Demo/`: 7.5" 800x480 monochrome 6-screen demo (`GxEPD2_750_GDEY075T7`, UC8179).
 
 ### 4. Good Display Direct Register Drivers (`arduino/good_display/`)
 Vendor-provided bare-metal C++ drivers adapted for the Feather RP2040 ThinkInk pinout and `SPI1` bus. Full details: [good_display/README.md](file:///Users/mordor/Src/adafruit-feather-thinkink-examples/arduino/good_display/README.md).
@@ -94,6 +96,7 @@ Vendor-provided bare-metal C++ drivers adapted for the Feather RP2040 ThinkInk p
 - `GDEY0266T90/`: 2.66" monochrome (SSD1680).
 - `GDEY0266T90H/`: 2.66" 360x184 monochrome (SSD1685).
 - `GDEY0266Z90/`: 2.66" tricolor (SSD1680).
+- `GDEY075T7/`: 7.5" 800x480 monochrome (UC8179), full, fast, 4-gray, and partial refresh clock.
 
 ### 5. Waveshare Vendor Drivers (`arduino/`)
 Ported Waveshare Arduino library examples adapted to use `SPI1` and `PIN_EPD_*` pin mappings:
@@ -105,3 +108,4 @@ Ported Waveshare Arduino library examples adapted to use `SPI1` and `PIN_EPD_*` 
 - `Waveshare_3in52/`: 3.52" 360x240 tricolor vendor driver (UC8253).
 - `Waveshare_3in52_PanelID/`: 3.52" tricolor vendor driver with OTP panel ID query.
 - `Waveshare_3in7g/`: 3.7" 240x416 4-color vendor driver (IST7163). Full refresh (~20 s) and fast refresh (~15 s).
+- `Waveshare_7in5_V2/`: 7.5" 800x480 monochrome vendor driver (UC8179) using the factory OTP waveform, with fast refresh, `GUI_Paint`, partial clock, and 40 s BUSY timeout.

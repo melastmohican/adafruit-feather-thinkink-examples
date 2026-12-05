@@ -36,6 +36,7 @@ These sketches implement custom subclass drivers inside the sketch file for pane
 - `ThinkInk_GDEY0213F52/`: Good Display 2.13" 250x122 4-color panel (JD79676A). Uses local class `ThinkInk_213_Quadcolor_GDEY0213F52` subclassing `Adafruit_JD79661` with a 40-second busy timeout.
 - `ThinkInk_GDEY0266T90H/`: Good Display 2.66" 360x184 monochrome panel (SSD1685). Uses local class `ThinkInk_266_Mono_GDEY0266T90H` subclassing `Adafruit_SSD1680`. Sets the 0x21 register source resolution to 184 to avoid edge noise artifacts.
 - `ThinkInk_GDEQ0426T82_MacPaint/`: Good Display 4.26" 800x480 monochrome panel (SSD1677). Implements the MacPaint handwriting benchmark using upstream `ThinkInk_426_Grayscale4_GDEQ`. Compares full-frame buffer retransmissions (~1.5 s per point) against direct partial window streaming.
+- `ThinkInk_GDEY075T7/`: Good Display 7.5" 800x480 monochrome panel (UC8179). Uses upstream `ThinkInk_750_Mono_AAAMFGN` for banner/typography and geometry screens.
 
 ## Required Libraries
 
